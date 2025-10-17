@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Памятка по использованию противогазов в ЧС</title>
+    <style>
+        /* Базовые стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Шапка сайта */
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Навигация */
+        nav {
+            background-color: #34495e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0;
+        }
+        
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #2c3e50;
+        }
+        
+        /* Основное содержимое */
+        main {
+            padding: 2rem 0;
+        }
+        
+        section {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        h3 {
+            color: #2980b9;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        /* Списки */
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Карточки */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .card {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .card.warning {
+            border-left-color: #e74c3c;
+            background: #fdf0ed;
+        }
+        
+        .card.success {
+            border-left-color: #2ecc71;
+            background: #f0f9f4;
+        }
+        
+        /* Таблица */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        th, td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        th {
+            background-color: #f1f5f9;
+            font-weight: 600;
+        }
+        
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        
+        /* Кнопки */
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background: #2980b9;
+        }
+        
+        .btn-download {
+            background: #2ecc71;
+        }
+        
+        .btn-download:hover {
+            background: #27ae60;
+        }
+        
+        /* Подвал */
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        footer p {
+            margin-bottom: 1rem;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            section {
+                padding: 1.5rem;
+            }
+            
+            .card-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* Дополнительные стили для улучшения UX */
+        .step-number {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .icon {
+            display: inline-block;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+        
+        .highlight {
+            background-color: #fff9c4;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <h1>Памятка по использованию противогазов в ЧС</h1>
+            <p>Простое и наглядное руководство, основанное на исследовательском проекте "Противогазы: история и актуальность"</p>
+        </div>
+    </header>
+    
+    <!-- Навигация -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#when-to-use">Когда использовать</a></li>
+                <li><a href="#how-to-put-on">Как надеть</a></li>
+                <li><a href="#how-to-check">Как проверить</a></li>
+                <li><a href="#common-mistakes">Частые ошибки</a></li>
+                <li><a href="#research-results">Результаты исследования</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Основное содержимое -->
+    <main class="container">
+        <!-- Когда использовать противогаз -->
+        <section id="when-to-use">
+            <h2>Когда нужно надевать противогаз?</h2>
+            <p>Противогаз необходимо использовать немедленно при следующих ситуациях:</p>
+            
+            <div class="card-container">
+                <div class="card warning">
+                    <h3><span class="icon">⚠️</span> Сигналы оповещения</h3>
+                    <ul>
+                        <li>Сигнал «Внимание всем!» (сирены, гудки)</li>
+                        <li>Объявление по радио/телевидению о химической или радиационной аварии</li>
+                        <li>Сообщения от экстренных служб</li>
+                    </ul>
+                </div>
+                
+                <div class="card warning">
+                    <h3><span class="icon">👃</span> Признаки опасности</h3>
+                    <ul>
+                        <li>Появление постороннего запаха (хлор, аммиак, горький миндаль)</li>
+                        <li>Образование неизвестного тумана, дыма или пыли</li>
+                        <li>Выпадение подозрительных осадков</li>
+                    </ul>
+                </div>
+                
+                <div class="card warning">
+                    <h3><span class="icon">🤒</span> Симптомы у людей</h3>
+                    <ul>
+                        <li>Резь в глазах, слезотечение</li>
+                        <li>Внезапный кашель, затрудненное дыхание</li>
+                        <li>Головокружение, тошнота</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Как надеть противогаз -->
+        <section id="how-to-put-on">
+            <h2>Как правильно надеть противогаз за 7 секунд</h2>
+            
+            <div class="card success">
+                <h3>Последовательность действий:</h3>
+                <ol>
+                    <li><span class="step-number">1</span> <strong>Задержать дыхание</strong>, закрыть глаза</li>
+                    <li><span class="step-number">2</span> Достать противогаз из сумки, снять головной убор</li>
+                    <li><span class="step-number">3</span> Взять маску двумя руками за края у нижней части</li>
+                    <li><span class="step-number">4</span> Приложить нижнюю часть маски к подбородку</li>
+                    <li><span class="step-number">5</span> Резко натянуть маску на голову сверху вниз</li>
+                    <li><span class="step-number">6</span> Расправить маску, чтобы не было складок</li>
+                    <li><span class="step-number">7</span> Сделать резкий выдох, открыть глаза, возобновить дыхание</li>
+                </ol>
+            </div>
+            
+            <h3>Важные моменты:</h3>
+            <ul>
+                <li>Волосы должны быть убраны и не мешать прилеганию маски</li>
+                <li>Борода и усы могут нарушить герметичность - учитывайте это</li>
+                <li>После надевания не снимайте противогаз до сигнала отбоя или выхода в безопасную зону</li>
+            </ul>
+        </section>
+        
+        <!-- Как проверить противогаз -->
+        <section id="how-to-check">
+            <h2>Как проверить герметичность противогаза</h2>
+            
+            <div class="card-container">
+                <div class="card">
+                    <h3>Базовый метод проверки</h3>
+                    <ol>
+                        <li>Наденьте противогаз правильно</li>
+                        <li>Ладонью плотно закройте отверстие фильтрующей коробки</li>
+                        <li>Сделайте глубокий вдох</li>
+                        <li>Задержите дыхание на 2-3 секунды</li>
+                    </ol>
+                    <p><strong>Исправный противогаз:</strong> маска плотно прижимается к лицу, воздух не подсасывается</p>
+                    <p><strong>Неисправен:</strong> чувствуется, как воздух проходит по краям маски</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Контрольная проверка с индикатором</h3>
+                    <ol>
+                        <li>Наденьте правильно подобранный противогаз</li>
+                        <li>Поднесите ватный тампон с каплей парфюма/эфирного масла к местам возможной разгерметизации</li>
+                        <li>Медленно поводите тампоном на расстоянии 2-3 см от маски</li>
+                    </ol>
+                    <p><strong>Исправный:</strong> запах не ощущается</p>
+                    <p><strong>Неисправен:</strong> запах проникает под маску в определенных местах</p>
+                </div>
+            </div>
+            
+            <h3>Критические точки для проверки герметичности:</h3>
+            <ul>
+                <li>Линия обтюратора по всему периметру прилегания к лицу</li>
+                <li>Область скул и висков (наиболее частые места проникновения)</li>
+                <li>Подбородочная часть (особенно при разговоре)</li>
+                <li>Переносица (важно для людей с нестандартным профилем носа)</li>
+            </ul>
+        </section>
+        
+        <!-- Частые ошибки -->
+        <section id="common-mistakes">
+            <h2>Частые ошибки при использовании противогаза</h2>
+            
+            <div class="card-container">
+                <div class="card warning">
+                    <h3>Ошибки при надевании</h3>
+                    <ul>
+                        <li>Надевание после начала вдоха зараженного воздуха</li>
+                        <li>Нарушение последовательности надевания</li>
+                        <li>Незаправленные волосы под обтюратор</li>
+                        <li>Неправильный подбор размера</li>
+                    </ul>
+                </div>
+                
+                <div class="card warning">
+                    <h3>Ошибки при использовании</h3>
+                    <ul>
+                        <li>Снятие противогаза при явном запахе или раздражении дыхания</li>
+                        <li>Использование противогаза с поврежденной маской или просроченным фильтром</li>
+                        <li>Несвоевременная замена фильтра</li>
+                        <li>Неправильное хранение</li>
+                    </ul>
+                </div>
+                
+                <div class="card warning">
+                    <h3>Ошибки при проверке</h3>
+                    <ul>
+                        <li>Отсутствие регулярной проверки герметичности</li>
+                        <li>Игнорирование первых признаков неисправности</li>
+                        <li>Проверка только после длительного хранения</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Результаты исследования -->
+        <section id="research-results">
+            <h2>Результаты исследовательского проекта</h2>
+            
+            <p>В рамках исследовательского проекта "Противогазы: история и актуальность" были получены следующие важные выводы:</p>
+            
+            <h3>Сравнение эффективности противогазов</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Модель противогаза</th>
+                        <th>Время до проникновения запаха</th>
+                        <th>Удобство использования</th>
+                        <th>Рекомендация</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ГП-5 (устаревшая модель)</td>
+                        <td>10-60 секунд</td>
+                        <td>Низкое</td>
+                        <td>Не рекомендуется</td>
+                    </tr>
+                    <tr>
+                        <td>ГП-7ВМ</td>
+                        <td>2-5 минут</td>
+                        <td>Среднее</td>
+                        <td>Приемлемо для гражданской обороны</td>
+                    </tr>
+                    <tr>
+                        <td>ПБФ "Хомяк" (современная)</td>
+                        <td>5+ минут</td>
+                        <td>Высокое</td>
+                        <td>Рекомендуется для профессионального использования</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3>Ключевые выводы исследования:</h3>
+            <div class="card success">
+                <ul>
+                    <li><span class="highlight">Герметичность важнее фильтра</span> - 95% эффективности защиты зависит от правильной посадки маски</li>
+                    <li>Современные ФПК обеспечивают защиту в 3-4 раза дольше устаревших аналогов</li>
+                    <li>70% участников эксперимента не смогли правильно надеть противогаз без предварительного обучения</li>
+                    <li>Наиболее уязвимые места для проникновения веществ: виски (40% случаев), подбородок (35%), переносица (25%)</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container">
+            <p>© 2024 Исследовательский проект "Противогазы: история и актуальность"</p>
+            <p>Все права защищены. Материалы основаны на практических исследованиях.</p>
+        </div>
+    </footer>
+</body>
+
+    
